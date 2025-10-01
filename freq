@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vask.ai Healing Mandala</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.39/Tone.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin:0;
+      padding:0;
+      background: #111;
+      color: #eee;
+      text-align: center;
+    }
+    header {
+      padding: 50px 20px 20px 20px;
+      background: linear-gradient(135deg, #4a148c, #880e4f);
+      color: #fff;
+    }
+    header h1 {
+      margin:0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    .instructions {
+      margin: 30px 20px;
+      font-size: 1em;
+      line-height: 1.6em;
+    }
+    .mandala-container {
+      position: relative;
+      width: 90%;
+      max-width: 600px;
+      padding-top: 100%; /* square ratio */
+      margin: 30px auto;
+    }
+    iframe {
+      position: absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      border:none;
+      border-radius:10px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    }
+    .buttons {
+      margin: 30px auto;
+    }
+    .buttons a {
+      display:inline-block;
+      margin: 10px 10px;
+      padding: 12px 25px;
+      font-size: 1em;
+      text-decoration:none;
+      border-radius:8px;
+      background: #4a148c;
+      color: #fff;
+      transition: background 0.3s;
+    }
+    .buttons a:hover {
+      background: #880e4f;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vask.ai Healing Mandala</h1>
+    <p>Type a word to see its unique mandala and hear its healing Solfeggio frequencies.</p>
+  </header>
+
+  <div class="instructions">
+    <p>Enter any word into the app below. Each letter is mapped to a Solfeggio frequency to create a harmonious, meditative sound. Watch the mandala visualization form in real time, reflecting the energy of your word.</p>
+    <p>Use this as a meditative tool, for inspiration, or just for fun!</p>
+  </div>
+
+  <div class="mandala-container">
+    <iframe src="https://username.github.io/word_mandala_solfeggio.html"></iframe>
+  </div>
+
+  <div class="buttons">
+    <a href="https://username.github.io/word_mandala_solfeggio.html" target="_blank">Open in New Tab</a>
+    <a href="#" onclick="alert('Download feature coming soon!')">Download Mandala Image</a>
+  </div>
+
+  <footer>
+    © 2025 Vask.ai • Crafted for wellness experiences
+  </footer>
+</body>
+</html>
